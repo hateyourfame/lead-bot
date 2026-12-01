@@ -1,0 +1,16 @@
+# Локальные настройки и данные
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+*.tsbuildinfo
+.DS_Store
